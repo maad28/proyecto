@@ -1,0 +1,29 @@
+{
+  "formulario": {
+    "especie": "dog",
+    "size": "medium",
+    "edad": 3,
+    "raza": "Labrador",
+    "alergias": "no",
+    "residencia": "medium",
+    "esterilizacion": "yes",
+    "kids": "no",
+    "temperamento": "funny",
+    "atencionMedica": "no"
+  },
+  "mascotas": [
+    {
+      "id": 1,
+      "nombre": "Max",
+      "especie": "dog",
+      "edad": 2,
+      "raza": "Labrador",
+      "foto": "max.jpg",
+      "temperamento": "funny",
+      "size": "medium",
+      "residencia": "medium",
+      "esterilizacion": "yes",
+      "atencionMedica": "no"
+    }
+  ]
+}
